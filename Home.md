@@ -1,7 +1,5 @@
 # Welcome to the memory-game wiki!
 
-![Game Icon](https://image.flaticon.com/icons/png/512/301/301639.png)
-
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris dapibus aliquam neque vitae pharetra. Nullam in ante quis diam faucibus interdum gravida quis dui. Suspendisse faucibus ipsum nulla, vel eleifend enim sodales venenatis. Integer eget mattis dolor. Nunc ultrices justo et tristique imperdiet. Nunc suscipit dui eget sapien hendrerit, et faucibus augue faucibus. Aenean convallis lectus in risus fringilla, at dapibus justo sodales. Praesent mattis ultrices ante, non efficitur lorem dapibus at. Vivamus eu hendrerit arcu. Quisque in pharetra neque.
 
 ## What you'll get from Memory Game
